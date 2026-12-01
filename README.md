@@ -292,7 +292,6 @@ Abra o front-end web (HTML/CSS/JS) apontando para a URL da API.
 ## 📅 Gerenciamento ágil
 
 O desenvolvimento foi organizado com **Product Backlog**, **Sprint Backlog** e quadro **Kanban** (To Do, In Progress, Done), em quatro sprints.
-[(https://trello.com/b/Yentb5kl/pim-iii)]
 
 ### Requisitos funcionais
 
